@@ -14,9 +14,9 @@ https://www.ri.cmu.edu/app/uploads/2017/11/GeyerHerr-ReflexModel2Column.pdf
 Musculoskeletal physics/theory		
 		
 https://courses.lumenlearning.com/atd-austincc-physics1/chapter/9-6-forces-and-torques-in-muscles-and-joints/				
-https://www.youtube.com/watch?v=VVL-8zr2hk4	 			
-https://www.youtube.com/watch?v=jg4e8W44_E4	 			
-https://www.youtube.com/watch?v=Tu6e9_SrzBA	
+* https://www.youtube.com/watch?v=VVL-8zr2hk4	 			
+* https://www.youtube.com/watch?v=jg4e8W44_E4	 			
+* https://www.youtube.com/watch?v=Tu6e9_SrzBA	
 			
 Musculoskeletal modeling		
 		
