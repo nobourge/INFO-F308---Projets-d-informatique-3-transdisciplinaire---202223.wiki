@@ -7,3 +7,6 @@ GeneAI
 
 LEAP
 * https://www.youtube.com/watch?v=_caV_y4YPPk
+
+wiki other
+* https://github.com/PythonDeveloperNotes/GA-Main/wiki/Examples
