@@ -1,8 +1,8 @@
 https://api.projectchrono.org/tutorial_pychrono_demo_tensorflow.html
 
-Proceed ([y]/n)? y
+```
 
-``
+Proceed ([y]/n)? y
 
 Downloading and Extracting Packages
 scipy-1.9.3          | 28.2 MB   | ############################################################################ | 100%
@@ -20,4 +20,4 @@ Executing transaction: \
         $ conda install scikit-learn-intelex
         $ python -m sklearnex my_application.py
 
-``
+```
