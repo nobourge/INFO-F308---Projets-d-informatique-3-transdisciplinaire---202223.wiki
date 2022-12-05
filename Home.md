@@ -1,5 +1,7 @@
 Welcome to the INFO-F308---Projets-d-informatique-3-transdisciplinaire---202223 wiki!
 
+Video
+* https://www.youtube.com/playlist?list=PLy9Bku6Si0w-hXL98safFQRaJLOiE3OWj
 * https://lambdalabs.com/service/gpu-cloud?utm_source=two-minute-papers&utm_campaign=relevant-videos&utm_medium=video
 
 Walking/locomotion simulation and optimization	
@@ -31,7 +33,9 @@ Similar projects
 			
 * https://github.com/noio/peas				
 * https://github.com/Ipsedo/EvoMotion	
-			
+* https://github.com/Anmol6/locomotion
+* https://github.com/keiwando/evolution Assets,Scripts
+* 			
 PyChrono		
 		
 * https://api.projectchrono.org/7.0.0/namespacechrono.html				
