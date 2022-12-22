@@ -35,7 +35,8 @@ Similar projects
 * https://github.com/Ipsedo/EvoMotion	
 * https://github.com/Anmol6/locomotion
 * https://github.com/keiwando/evolution Assets,Scripts
-* 			
+* https://github.com/robertjankowski/ga-openai-gym
+			
 PyChrono		
 		
 * https://api.projectchrono.org/7.0.0/namespacechrono.html				
