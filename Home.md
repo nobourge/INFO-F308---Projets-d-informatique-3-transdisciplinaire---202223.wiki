@@ -35,7 +35,10 @@ Similar projects
 * https://github.com/Ipsedo/EvoMotion	
 * https://github.com/Anmol6/locomotion
 * https://github.com/keiwando/evolution Assets,Scripts
+
+# Open-AI Gym
 * https://github.com/robertjankowski/ga-openai-gym
+* https://github.com/shivaverma/OpenAIGym#:~:text=After-,600,-episodes%2C%20it%20learns
 			
 PyChrono		
 		
